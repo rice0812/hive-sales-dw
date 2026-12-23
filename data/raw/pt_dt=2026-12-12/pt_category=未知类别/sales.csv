@@ -1,0 +1,3 @@
+order_id,order_date,order_time,category,product_id,region,channel,payment_method,quantity,unit_price,discount_amount,sales_amount
+10060137,2026-12-12,21:58:00,未知类别,PJJ023,华北,小程序,微信支付,2,63.02,12.60,113.44
+10060141,2026-12-12,15:51:00,未知类别,PFS048,西南, MINIAPP , 支付宝 ,3,210.01,63.00,567.03

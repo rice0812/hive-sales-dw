@@ -1,0 +1,5 @@
+order_id,order_date,order_time,category,product_id,region,channel,payment_method,quantity,unit_price,discount_amount,sales_amount
+10060128,2026-12-04,18:49:00,未知类别,PFS033,东北, MINIAPP , 微信支付 ,1,104.55,10.46,94.09
+10060131,2026-12-04,19:11:00,未知类别,PSP017,华东, APP , 银行卡 ,2,103.06,20.61,185.51
+10060132,2026-12-04,13:16:00,未知类别,PDG001,华北,pc,支付宝,2,2559.33,511.87,4606.79
+10060138,2026-12-04,21:10:00,未知类别,PMZ003,华北,miniapp, 微信支付 ,2,421.12,84.22,758.02

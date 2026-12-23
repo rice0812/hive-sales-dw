@@ -1,0 +1,38 @@
+DWS_FINISHED rc=0 seconds=54
+===TAIL
+Starting Job = job_1798018745145_0054, Tracking URL = http://hadoop1:8088/proxy/application_1798018745145_0054/
+Kill Command = /export/servers/hadoop/bin/mapred job  -kill job_1798018745145_0054
+Hadoop job information for Stage-1: number of mappers: 1; number of reducers: 1
+2026-12-23 18:22:48,420 Stage-1 map = 0%,  reduce = 0%
+2026-12-23 18:22:54,607 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 3.85 sec
+2026-12-23 18:23:02,820 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 10.87 sec
+MapReduce Total cumulative CPU time: 10 seconds 870 msec
+Ended Job = job_1798018745145_0054
+Loading data to table sales_dw.dws_sales_daily partition (dt=null)
+
+
+	 Time taken to load dynamic partitions: 1.202 seconds
+	 Time taken for adding to write entity : 0.003 seconds
+Launching Job 2 out of 2
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1798018745145_0055, Tracking URL = http://hadoop1:8088/proxy/application_1798018745145_0055/
+Kill Command = /export/servers/hadoop/bin/mapred job  -kill job_1798018745145_0055
+Hadoop job information for Stage-3: number of mappers: 1; number of reducers: 1
+2026-12-23 18:23:11,137 Stage-3 map = 0%,  reduce = 0%
+2026-12-23 18:23:16,303 Stage-3 map = 100%,  reduce = 0%, Cumulative CPU 1.47 sec
+2026-12-23 18:23:21,437 Stage-3 map = 100%,  reduce = 100%, Cumulative CPU 3.67 sec
+MapReduce Total cumulative CPU time: 3 seconds 670 msec
+Ended Job = job_1798018745145_0055
+MapReduce Jobs Launched: 
+Stage-Stage-1: Map: 1  Reduce: 1   Cumulative CPU: 10.87 sec   HDFS Read: 1176151 HDFS Write: 410476 SUCCESS
+Stage-Stage-3: Map: 1  Reduce: 1   Cumulative CPU: 3.67 sec   HDFS Read: 154166 HDFS Write: 175139 SUCCESS
+Total MapReduce CPU Time Spent: 14 seconds 540 msec
+OK
+Time taken: 44.251 seconds
+===RESULT

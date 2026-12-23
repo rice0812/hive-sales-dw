@@ -1,0 +1,93 @@
+===VERIFY_START 2026-12-23 18:32:12
+HBASE_VERIFY_EXIT=0
+===STDOUT
+hbase:001:0> # 按不同维度查询，与 Hive ADS 结果核对。
+hbase:002:0> # 1. 总体指标（单行 Get）
+hbase:003:0> get 'ads_sales_metrics', 'overview|ALL|ALL|ALL'
+COLUMN  CELL
+ i:updated_at timestamp=2026-12-23T18:31:12.941, value=2026-12-23 18:31:11
+ m:aov timestamp=2026-12-23T18:31:12.941, value=1912.40
+ m:discount timestamp=2026-12-23T18:31:12.941, value=9107795.85
+ m:gross timestamp=2026-12-23T18:31:12.941, value=123851644.02
+ m:orders timestamp=2026-12-23T18:31:12.941, value=60000
+ m:qty timestamp=2026-12-23T18:31:12.941, value=172882
+ m:sales timestamp=2026-12-23T18:31:12.941, value=114743848.17
+1 row(s)
+Took 0.5380 seconds
+hbase:004:0> # 2. 维度前缀扫描：全部六类商品
+hbase:005:0> scan 'ads_sales_metrics', {ROWPREFIXFILTER => 'category|', COLUMNS => ['m:sales','m:aov'], FORMATTER => 'toString'}
+ROW  COLUMN+CELL
+ category|图书文娱|ALL|ALL column=m:aov, timestamp=2026-12-23T18:31:12.941, value=200.56
+ category|图书文娱|ALL|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=947259.60
+ category|家居日用|ALL|ALL column=m:aov, timestamp=2026-12-23T18:31:12.941, value=581.33
+ category|家居日用|ALL|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=5194743.32
+ category|数码家电|ALL|ALL column=m:aov, timestamp=2026-12-23T18:31:12.941, value=6989.94
+ category|数码家电|ALL|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=84683148.14
+ category|服饰鞋包|ALL|ALL column=m:aov, timestamp=2026-12-23T18:31:12.941, value=1006.85
+ category|服饰鞋包|ALL|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=11978539.28
+ category|美妆个护|ALL|ALL column=m:aov, timestamp=2026-12-23T18:31:12.941, value=981.03
+ category|美妆个护|ALL|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=8946970.78
+ category|食品生鲜|ALL|ALL column=m:aov, timestamp=2026-12-23T18:31:12.941, value=226.60
+ category|食品生鲜|ALL|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=2993187.05
+6 row(s)
+Took 0.0403 seconds
+hbase:006:0> # 3. 按类别×地区前缀扫描：数码家电在七大区的销售
+hbase:007:0> scan 'ads_sales_metrics', {ROWPREFIXFILTER => 'category_region|数码家电|', COLUMNS => ['m:sales'], FORMATTER => 'toString'}
+ROW  COLUMN+CELL
+ category_region|数码家电|东北|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=4836218.70
+ category_region|数码家电|华东|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=25347429.43
+ category_region|数码家电|华中|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=11946874.17
+ category_region|数码家电|华北|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=13079443.47
+ category_region|数码家电|华南|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=17080894.90
+ category_region|数码家电|西北|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=3942834.19
+ category_region|数码家电|西南|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=8449453.28
+7 row(s)
+Took 0.0140 seconds
+hbase:008:0> # 4. 日期范围扫描：12 月 10 日—12 月 14 日的日销售趋势（STARTROW 含，STOPROW 不含）
+hbase:009:0> #    daily 是连续行键段，直接限定起止行，避免 PrefixFilter 与行范围叠加造成全前缀返回。
+hbase:010:0> scan 'ads_sales_metrics', {STARTROW => 'daily|ALL|ALL|2026-12-10', STOPROW => 'daily|ALL|ALL|2026-12-15', COLUMNS => ['m:sales','m:aov'], FORMATTER => 'toString'}
+ROW  COLUMN+CELL
+ daily|ALL|ALL|2026-12-10 column=m:aov, timestamp=2026-12-23T18:31:12.941, value=2021.81
+ daily|ALL|ALL|2026-12-10 column=m:sales, timestamp=2026-12-23T18:31:12.941, value=4043627.87
+ daily|ALL|ALL|2026-12-11 column=m:aov, timestamp=2026-12-23T18:31:12.941, value=1890.82
+ daily|ALL|ALL|2026-12-11 column=m:sales, timestamp=2026-12-23T18:31:12.941, value=3781649.93
+ daily|ALL|ALL|2026-12-12 column=m:aov, timestamp=2026-12-23T18:31:12.941, value=2507.12
+ daily|ALL|ALL|2026-12-12 column=m:sales, timestamp=2026-12-23T18:31:12.941, value=5014240.97
+ daily|ALL|ALL|2026-12-13 column=m:aov, timestamp=2026-12-23T18:31:12.941, value=2044.26
+ daily|ALL|ALL|2026-12-13 column=m:sales, timestamp=2026-12-23T18:31:12.941, value=4088524.79
+ daily|ALL|ALL|2026-12-14 column=m:aov, timestamp=2026-12-23T18:31:12.941, value=1748.74
+ daily|ALL|ALL|2026-12-14 column=m:sales, timestamp=2026-12-23T18:31:12.941, value=3497473.92
+5 row(s)
+Took 0.0138 seconds
+hbase:011:0> # 5. 渠道维度查询
+hbase:012:0> scan 'ads_sales_metrics', {ROWPREFIXFILTER => 'channel|', COLUMNS => ['m:orders','m:sales','m:aov'], FORMATTER => 'toString'}
+ROW  COLUMN+CELL
+ channel|APP|ALL|ALL column=m:aov, timestamp=2026-12-23T18:31:12.941, value=1905.35
+ channel|APP|ALL|ALL column=m:orders, timestamp=2026-12-23T18:31:12.941, value=27796
+ channel|APP|ALL|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=52961034.56
+ channel|PC商城|ALL|ALL column=m:aov, timestamp=2026-12-23T18:31:12.941, value=1934.92
+ channel|PC商城|ALL|ALL column=m:orders, timestamp=2026-12-23T18:31:12.941, value=12100
+ channel|PC商城|ALL|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=23412534.01
+ channel|小程序|ALL|ALL column=m:aov, timestamp=2026-12-23T18:31:12.941, value=1893.15
+ channel|小程序|ALL|ALL column=m:orders, timestamp=2026-12-23T18:31:12.941, value=14153
+ channel|小程序|ALL|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=26793781.65
+ channel|线下门店|ALL|ALL column=m:aov, timestamp=2026-12-23T18:31:12.941, value=1945.30
+ channel|线下门店|ALL|ALL column=m:orders, timestamp=2026-12-23T18:31:12.941, value=5951
+ channel|线下门店|ALL|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=11576497.95
+4 row(s)
+Took 0.0152 seconds
+hbase:013:0> # 6. 只命中某一行且带过滤器的查询：华东地区销售
+hbase:014:0> scan 'ads_sales_metrics', {FILTER => "PrefixFilter('region|华东|')", COLUMNS => ['m:sales'], FORMATTER => 'toString'}
+ROW  COLUMN+CELL
+ region|华东|ALL|ALL column=m:sales, timestamp=2026-12-23T18:31:12.941, value=34193935.15
+1 row(s)
+Took 0.0241 seconds
+hbase:015:0> # 7. 查看行数（数据量小，全表 SCAN 即可）
+hbase:016:0> count 'ads_sales_metrics'
+94 row(s)
+Took 0.0734 seconds
+=> 94
+hbase:017:0> 
+===STDERR_TAIL
+2026-12-23 18:32:16,392 WARN  [main] util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-23 18:32:20

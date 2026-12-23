@@ -1,0 +1,16 @@
+# 按不同维度查询，与 Hive ADS 结果核对。
+# 1. 总体指标（单行 Get）
+get 'ads_sales_metrics', 'overview|ALL|ALL|ALL'
+# 2. 维度前缀扫描：全部六类商品
+scan 'ads_sales_metrics', {ROWPREFIXFILTER => 'category|', COLUMNS => ['m:sales','m:aov'], FORMATTER => 'toString'}
+# 3. 按类别×地区前缀扫描：数码家电在七大区的销售
+scan 'ads_sales_metrics', {ROWPREFIXFILTER => 'category_region|数码家电|', COLUMNS => ['m:sales'], FORMATTER => 'toString'}
+# 4. 日期范围扫描：12 月 10 日—12 月 14 日的日销售趋势（STARTROW 含，STOPROW 不含）
+#    daily 是连续行键段，直接限定起止行，避免 PrefixFilter 与行范围叠加造成全前缀返回。
+scan 'ads_sales_metrics', {STARTROW => 'daily|ALL|ALL|2026-12-10', STOPROW => 'daily|ALL|ALL|2026-12-15', COLUMNS => ['m:sales','m:aov'], FORMATTER => 'toString'}
+# 5. 渠道维度查询
+scan 'ads_sales_metrics', {ROWPREFIXFILTER => 'channel|', COLUMNS => ['m:orders','m:sales','m:aov'], FORMATTER => 'toString'}
+# 6. 只命中某一行且带过滤器的查询：华东地区销售
+scan 'ads_sales_metrics', {FILTER => "PrefixFilter('region|华东|')", COLUMNS => ['m:sales'], FORMATTER => 'toString'}
+# 7. 查看行数（数据量小，全表 SCAN 即可）
+count 'ads_sales_metrics'

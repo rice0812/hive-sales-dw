@@ -1,0 +1,38 @@
+{
+  "generator": "data-generator/generate_sales_data.py",
+  "seed": 20261223,
+  "date_range": [
+    "2026-12-01",
+    "2026-12-30"
+  ],
+  "raw_rows": 60780,
+  "raw_dataset_rows": 60180,
+  "raw_duplicate_rows": 600,
+  "partition_file_count": 194,
+  "expected_clean_rows": 60000,
+  "expected_removed": {
+    "duplicates": 600,
+    "invalid": 180
+  },
+  "invalid_reason_counts": {
+    "missing_value": 30,
+    "quantity_nonpositive": 15,
+    "quantity_not_numeric": 10,
+    "unit_price_nonpositive": 10,
+    "discount_exceeds_gross": 10,
+    "sales_mismatch": 30,
+    "time_invalid": 20,
+    "category_unknown": 20,
+    "region_unknown": 15,
+    "channel_unknown": 10,
+    "payment_unknown": 10
+  },
+  "clean_expected": {
+    "order_count": 60000,
+    "total_quantity": 172882,
+    "gross_amount": 123851644.02,
+    "discount_amount": 9107795.85,
+    "sales_amount": 114743848.17,
+    "avg_order_value": 1912.4
+  }
+}

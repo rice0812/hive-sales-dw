@@ -1,0 +1,2 @@
+order_id,order_date,order_time,category,product_id,region,channel,payment_method,quantity,unit_price,discount_amount,sales_amount
+10060136,2026-12-02,15:41:00,未知类别,PJJ014,西南,miniapp, 支付宝 ,2,68.50,13.70,123.30

@@ -1,0 +1,3 @@
+# HBase 结果表：行键 指标类型|维度值1|维度值2|统计周期，指标列族 m，信息列族 i。
+create 'ads_sales_metrics', 'm', 'i'
+describe 'ads_sales_metrics'

@@ -1,0 +1,2 @@
+order_id,order_date,order_time,category,product_id,region,channel,payment_method,quantity,unit_price,discount_amount,sales_amount
+10060130,2026-12-27,14:43:00,未知类别,PSP031,西南,miniapp,微信支付,1,132.45,13.25,119.20

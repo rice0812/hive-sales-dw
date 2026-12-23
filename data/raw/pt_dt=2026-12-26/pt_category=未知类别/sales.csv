@@ -1,0 +1,3 @@
+order_id,order_date,order_time,category,product_id,region,channel,payment_method,quantity,unit_price,discount_amount,sales_amount
+10060126,2026-12-26,14:42:00,未知类别,PFS019,西南,app,微信支付,2,603.42,120.68,1086.16
+10060133,2026-12-26,20:14:00,未知类别,PDG006,华东,APP,云闪付,3,4592.05,1377.62,12398.53

@@ -1,0 +1,2 @@
+order_id,order_date,order_time,category,product_id,region,channel,payment_method,quantity,unit_price,discount_amount,sales_amount
+10060134,2026-12-11,19:06:00,未知类别,PTS012,华北, MINIAPP , 微信支付 ,3,107.27,32.18,289.63

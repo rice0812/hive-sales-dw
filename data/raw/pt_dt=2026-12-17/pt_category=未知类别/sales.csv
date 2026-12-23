@@ -1,0 +1,2 @@
+order_id,order_date,order_time,category,product_id,region,channel,payment_method,quantity,unit_price,discount_amount,sales_amount
+10060135,2026-12-17,21:30:00,未知类别,PFS002,华南, store ,微信支付,2,569.90,113.98,1025.82

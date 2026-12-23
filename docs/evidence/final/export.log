@@ -1,0 +1,42 @@
+2026年 12月 23日 星期三 18:30:28 CST
+EXIT=0 SECONDS=42
+EXPORT_FINISHED rc=0 seconds=42
+===TAIL
+Starting Job = job_1798018745145_0077, Tracking URL = http://hadoop1:8088/proxy/application_1798018745145_0077/
+Kill Command = /export/servers/hadoop/bin/mapred job  -kill job_1798018745145_0077
+Hadoop job information for Stage-1: number of mappers: 7; number of reducers: 0
+2026-12-23 18:30:46,794 Stage-1 map = 0%,  reduce = 0%
+2026-12-23 18:30:50,969 Stage-1 map = 29%,  reduce = 0%, Cumulative CPU 3.82 sec
+2026-12-23 18:30:58,135 Stage-1 map = 57%,  reduce = 0%, Cumulative CPU 7.63 sec
+2026-12-23 18:31:03,448 Stage-1 map = 86%,  reduce = 0%, Cumulative CPU 11.43 sec
+2026-12-23 18:31:08,558 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 13.25 sec
+MapReduce Total cumulative CPU time: 13 seconds 250 msec
+Ended Job = job_1798018745145_0077
+Moving data to local directory /export/data/bigdata-course/ads_export
+MapReduce Jobs Launched: 
+Stage-Stage-1: Map: 7   Cumulative CPU: 13.25 sec   HDFS Read: 178315 HDFS Write: 7646 SUCCESS
+Total MapReduce CPU Time Spent: 13 seconds 250 msec
+OK
+Time taken: 32.169 seconds
+===FILES
+总用量 28K
+-rw-r--r--. 1 root root 3.6K 12月 23 18:31 000000_0
+-rw-r--r--. 1 root root 2.2K 12月 23 18:31 000001_0
+-rw-r--r--. 1 root root  488 12月 23 18:31 000002_0
+-rw-r--r--. 1 root root  525 12月 23 18:31 000003_0
+-rw-r--r--. 1 root root  326 12月 23 18:31 000004_0
+-rw-r--r--. 1 root root  318 12月 23 18:31 000005_0
+-rw-r--r--. 1 root root   79 12月 23 18:31 000006_0
+===LINES
+  42 ads_export/000000_0
+  30 ads_export/000001_0
+   6 ads_export/000002_0
+   7 ads_export/000003_0
+   4 ads_export/000004_0
+   4 ads_export/000005_0
+   1 ads_export/000006_0
+  94 总用量
+===HEAD
+category_region	图书文娱	东北	ALL	247	687	56335.43	3940.82	52394.61	212.12
+category_region	图书文娱	华东	ALL	1440	4201	312691.44	21469.21	291222.23	202.24
+category_region	图书文娱	华中	ALL	669	1950	142265.95	10196.33	132069.62	197.41

@@ -1,0 +1,42 @@
+DWD_FINISHED rc=0 seconds=63
+===TAIL
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1798018745145_0052, Tracking URL = http://hadoop1:8088/proxy/application_1798018745145_0052/
+Kill Command = /export/servers/hadoop/bin/mapred job  -kill job_1798018745145_0052
+Hadoop job information for Stage-1: number of mappers: 1; number of reducers: 1
+2026-12-23 18:21:46,620 Stage-1 map = 0%,  reduce = 0%
+2026-12-23 18:21:56,923 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 10.22 sec
+2026-12-23 18:22:06,172 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 21.7 sec
+MapReduce Total cumulative CPU time: 21 seconds 700 msec
+Ended Job = job_1798018745145_0052
+Loading data to table sales_dw.dwd_sales_detail partition (dt=null)
+
+
+	 Time taken to load dynamic partitions: 1.164 seconds
+	 Time taken for adding to write entity : 0.003 seconds
+Launching Job 2 out of 2
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1798018745145_0053, Tracking URL = http://hadoop1:8088/proxy/application_1798018745145_0053/
+Kill Command = /export/servers/hadoop/bin/mapred job  -kill job_1798018745145_0053
+Hadoop job information for Stage-3: number of mappers: 1; number of reducers: 1
+2026-12-23 18:22:14,533 Stage-3 map = 0%,  reduce = 0%
+2026-12-23 18:22:19,687 Stage-3 map = 100%,  reduce = 0%, Cumulative CPU 2.65 sec
+2026-12-23 18:22:24,819 Stage-3 map = 100%,  reduce = 100%, Cumulative CPU 5.15 sec
+MapReduce Total cumulative CPU time: 5 seconds 150 msec
+Ended Job = job_1798018745145_0053
+MapReduce Jobs Launched: 
+Stage-Stage-1: Map: 1  Reduce: 1   Cumulative CPU: 21.7 sec   HDFS Read: 6011352 HDFS Write: 1429092 SUCCESS
+Stage-Stage-3: Map: 1  Reduce: 1   Cumulative CPU: 5.15 sec   HDFS Read: 191370 HDFS Write: 222911 SUCCESS
+Total MapReduce CPU Time Spent: 26 seconds 850 msec
+OK
+Time taken: 51.562 seconds

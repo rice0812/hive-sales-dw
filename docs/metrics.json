@@ -1,0 +1,961 @@
+{
+  "overall": {
+    "order_count": 60000,
+    "total_quantity": 172882,
+    "gross_amount": 123851644.02,
+    "discount_amount": 9107795.85,
+    "sales_amount": 114743848.17,
+    "avg_order_value": 1912.4,
+    "discount_rate_pct": 7.35
+  },
+  "hbase": {
+    "rows": 94,
+    "written": 94,
+    "failed": 0,
+    "read": 94,
+    "cells": 564,
+    "verified_rows": 94,
+    "verified_get": 1,
+    "verified_category": 6,
+    "verified_category_region_digital": 7,
+    "verified_daily_range": 5,
+    "verified_channel": 4,
+    "verified_region_filter": 1
+  },
+  "timing": {
+    "dwd": 63,
+    "dws": 54,
+    "ads": 423,
+    "export": 42,
+    "loader": 3
+  },
+  "timings_seconds": {
+    "dwd": 63,
+    "dws": 54,
+    "ads": 423,
+    "export": 42,
+    "loader": 3
+  },
+  "category": [
+    {
+      "category": "图书文娱",
+      "orders": 4723,
+      "qty": 13681,
+      "gross": 1018619.04,
+      "discount": 71359.44,
+      "sales": 947259.6,
+      "aov": 200.56,
+      "share": 0.83
+    },
+    {
+      "category": "家居日用",
+      "orders": 8936,
+      "qty": 25833,
+      "gross": 5609450.56,
+      "discount": 414707.24,
+      "sales": 5194743.32,
+      "aov": 581.33,
+      "share": 4.53
+    },
+    {
+      "category": "数码家电",
+      "orders": 12115,
+      "qty": 34696,
+      "gross": 91407999.16,
+      "discount": 6724851.02,
+      "sales": 84683148.14,
+      "aov": 6989.94,
+      "share": 73.8
+    },
+    {
+      "category": "服饰鞋包",
+      "orders": 11897,
+      "qty": 34096,
+      "gross": 12926355.68,
+      "discount": 947816.4,
+      "sales": 11978539.28,
+      "aov": 1006.85,
+      "share": 10.44
+    },
+    {
+      "category": "美妆个护",
+      "orders": 9120,
+      "qty": 26243,
+      "gross": 9663149.46,
+      "discount": 716178.68,
+      "sales": 8946970.78,
+      "aov": 981.03,
+      "share": 7.8
+    },
+    {
+      "category": "食品生鲜",
+      "orders": 13209,
+      "qty": 38333,
+      "gross": 3226070.12,
+      "discount": 232883.07,
+      "sales": 2993187.05,
+      "aov": 226.6,
+      "share": 2.61
+    }
+  ],
+  "channel": [
+    {
+      "channel": "APP",
+      "orders": 27796,
+      "qty": 80061,
+      "gross": 57244672.2,
+      "discount": 4283637.64,
+      "sales": 52961034.56,
+      "aov": 1905.35,
+      "share": 46.16
+    },
+    {
+      "channel": "PC商城",
+      "orders": 12100,
+      "qty": 34878,
+      "gross": 25265667.86,
+      "discount": 1853133.85,
+      "sales": 23412534.01,
+      "aov": 1934.92,
+      "share": 20.4
+    },
+    {
+      "channel": "小程序",
+      "orders": 14153,
+      "qty": 40702,
+      "gross": 28883897.11,
+      "discount": 2090115.46,
+      "sales": 26793781.65,
+      "aov": 1893.15,
+      "share": 23.35
+    },
+    {
+      "channel": "线下门店",
+      "orders": 5951,
+      "qty": 17241,
+      "gross": 12457406.85,
+      "discount": 880908.9,
+      "sales": 11576497.95,
+      "aov": 1945.3,
+      "share": 10.09
+    }
+  ],
+  "region": [
+    {
+      "region": "东北",
+      "orders": 3009,
+      "qty": 8695,
+      "gross": 6800575.89,
+      "discount": 494894.97,
+      "sales": 6305680.92,
+      "aov": 2095.61,
+      "share": 5.5
+    },
+    {
+      "region": "华东",
+      "orders": 17806,
+      "qty": 51404,
+      "gross": 36866727.22,
+      "discount": 2672792.07,
+      "sales": 34193935.15,
+      "aov": 1920.36,
+      "share": 29.8
+    },
+    {
+      "region": "华中",
+      "orders": 8479,
+      "qty": 24408,
+      "gross": 17475950.7,
+      "discount": 1302220.86,
+      "sales": 16173729.84,
+      "aov": 1907.5,
+      "share": 14.1
+    },
+    {
+      "region": "华北",
+      "orders": 9644,
+      "qty": 27646,
+      "gross": 19385110.01,
+      "discount": 1419497.85,
+      "sales": 17965612.16,
+      "aov": 1862.88,
+      "share": 15.66
+    },
+    {
+      "region": "华南",
+      "orders": 12246,
+      "qty": 35365,
+      "gross": 25178651.4,
+      "discount": 1856594.04,
+      "sales": 23322057.36,
+      "aov": 1904.46,
+      "share": 20.33
+    },
+    {
+      "region": "西北",
+      "orders": 2902,
+      "qty": 8434,
+      "gross": 5810570.86,
+      "discount": 431657.58,
+      "sales": 5378913.28,
+      "aov": 1853.52,
+      "share": 4.69
+    },
+    {
+      "region": "西南",
+      "orders": 5914,
+      "qty": 16930,
+      "gross": 12334057.94,
+      "discount": 930138.48,
+      "sales": 11403919.46,
+      "aov": 1928.29,
+      "share": 9.94
+    }
+  ],
+  "payment": [
+    {
+      "payment": "云闪付",
+      "orders": 7173,
+      "qty": 20486,
+      "gross": 14701908.99,
+      "discount": 1103405.34,
+      "sales": 13598503.65,
+      "aov": 1895.79,
+      "share": 11.85
+    },
+    {
+      "payment": "微信支付",
+      "orders": 21527,
+      "qty": 62226,
+      "gross": 44519297.36,
+      "discount": 3247250.31,
+      "sales": 41272047.05,
+      "aov": 1917.22,
+      "share": 35.97
+    },
+    {
+      "payment": "支付宝",
+      "orders": 20351,
+      "qty": 58634,
+      "gross": 42192248.05,
+      "discount": 3137152.5,
+      "sales": 39055095.55,
+      "aov": 1919.08,
+      "share": 34.04
+    },
+    {
+      "payment": "银行卡",
+      "orders": 10949,
+      "qty": 31536,
+      "gross": 22438189.62,
+      "discount": 1619987.7,
+      "sales": 20818201.92,
+      "aov": 1901.38,
+      "share": 18.14
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-12-01",
+      "orders": 2000,
+      "qty": 5506,
+      "gross": 4155253.69,
+      "discount": 293613.5,
+      "sales": 3861640.19,
+      "aov": 1930.82
+    },
+    {
+      "date": "2026-12-02",
+      "orders": 2000,
+      "qty": 5655,
+      "gross": 4015746.8,
+      "discount": 280600.64,
+      "sales": 3735146.16,
+      "aov": 1867.57
+    },
+    {
+      "date": "2026-12-03",
+      "orders": 2000,
+      "qty": 5645,
+      "gross": 4124643.7,
+      "discount": 317129.74,
+      "sales": 3807513.96,
+      "aov": 1903.76
+    },
+    {
+      "date": "2026-12-04",
+      "orders": 2000,
+      "qty": 5531,
+      "gross": 3685436.85,
+      "discount": 293350.23,
+      "sales": 3392086.62,
+      "aov": 1696.04
+    },
+    {
+      "date": "2026-12-05",
+      "orders": 2000,
+      "qty": 6254,
+      "gross": 4419122.14,
+      "discount": 294602.28,
+      "sales": 4124519.86,
+      "aov": 2062.26
+    },
+    {
+      "date": "2026-12-06",
+      "orders": 2000,
+      "qty": 6124,
+      "gross": 4230350.83,
+      "discount": 281205.43,
+      "sales": 3949145.4,
+      "aov": 1974.57
+    },
+    {
+      "date": "2026-12-07",
+      "orders": 2000,
+      "qty": 5463,
+      "gross": 3542937.21,
+      "discount": 261144.52,
+      "sales": 3281792.69,
+      "aov": 1640.9
+    },
+    {
+      "date": "2026-12-08",
+      "orders": 2000,
+      "qty": 5518,
+      "gross": 3856862.7,
+      "discount": 274961.78,
+      "sales": 3581900.92,
+      "aov": 1790.95
+    },
+    {
+      "date": "2026-12-09",
+      "orders": 2000,
+      "qty": 5512,
+      "gross": 3949349.64,
+      "discount": 283766.63,
+      "sales": 3665583.01,
+      "aov": 1832.79
+    },
+    {
+      "date": "2026-12-10",
+      "orders": 2000,
+      "qty": 5726,
+      "gross": 4379292.87,
+      "discount": 335665.0,
+      "sales": 4043627.87,
+      "aov": 2021.81
+    },
+    {
+      "date": "2026-12-11",
+      "orders": 2000,
+      "qty": 5529,
+      "gross": 4069124.78,
+      "discount": 287474.85,
+      "sales": 3781649.93,
+      "aov": 1890.82
+    },
+    {
+      "date": "2026-12-12",
+      "orders": 2000,
+      "qty": 7806,
+      "gross": 5644818.15,
+      "discount": 630577.18,
+      "sales": 5014240.97,
+      "aov": 2507.12
+    },
+    {
+      "date": "2026-12-13",
+      "orders": 2000,
+      "qty": 6180,
+      "gross": 4427600.16,
+      "discount": 339075.37,
+      "sales": 4088524.79,
+      "aov": 2044.26
+    },
+    {
+      "date": "2026-12-14",
+      "orders": 2000,
+      "qty": 5579,
+      "gross": 3758218.93,
+      "discount": 260745.01,
+      "sales": 3497473.92,
+      "aov": 1748.74
+    },
+    {
+      "date": "2026-12-15",
+      "orders": 2000,
+      "qty": 5690,
+      "gross": 4154895.68,
+      "discount": 288599.04,
+      "sales": 3866296.64,
+      "aov": 1933.15
+    },
+    {
+      "date": "2026-12-16",
+      "orders": 2000,
+      "qty": 5674,
+      "gross": 4088274.15,
+      "discount": 287545.56,
+      "sales": 3800728.59,
+      "aov": 1900.36
+    },
+    {
+      "date": "2026-12-17",
+      "orders": 2000,
+      "qty": 5471,
+      "gross": 4064500.32,
+      "discount": 279933.08,
+      "sales": 3784567.24,
+      "aov": 1892.28
+    },
+    {
+      "date": "2026-12-18",
+      "orders": 2000,
+      "qty": 5605,
+      "gross": 4114502.81,
+      "discount": 312812.46,
+      "sales": 3801690.35,
+      "aov": 1900.85
+    },
+    {
+      "date": "2026-12-19",
+      "orders": 2000,
+      "qty": 6170,
+      "gross": 4316542.28,
+      "discount": 301710.89,
+      "sales": 4014831.39,
+      "aov": 2007.42
+    },
+    {
+      "date": "2026-12-20",
+      "orders": 2000,
+      "qty": 6035,
+      "gross": 4242886.21,
+      "discount": 305166.49,
+      "sales": 3937719.72,
+      "aov": 1968.86
+    },
+    {
+      "date": "2026-12-21",
+      "orders": 2000,
+      "qty": 5498,
+      "gross": 4026019.93,
+      "discount": 287568.93,
+      "sales": 3738451.0,
+      "aov": 1869.23
+    },
+    {
+      "date": "2026-12-22",
+      "orders": 2000,
+      "qty": 5478,
+      "gross": 4069024.59,
+      "discount": 286147.32,
+      "sales": 3782877.27,
+      "aov": 1891.44
+    },
+    {
+      "date": "2026-12-23",
+      "orders": 2000,
+      "qty": 5424,
+      "gross": 4043337.77,
+      "discount": 295433.25,
+      "sales": 3747904.52,
+      "aov": 1873.95
+    },
+    {
+      "date": "2026-12-24",
+      "orders": 2000,
+      "qty": 5470,
+      "gross": 3890761.78,
+      "discount": 266186.41,
+      "sales": 3624575.37,
+      "aov": 1812.29
+    },
+    {
+      "date": "2026-12-25",
+      "orders": 2000,
+      "qty": 5554,
+      "gross": 4283019.61,
+      "discount": 314936.01,
+      "sales": 3968083.6,
+      "aov": 1984.04
+    },
+    {
+      "date": "2026-12-26",
+      "orders": 2000,
+      "qty": 5966,
+      "gross": 4395662.29,
+      "discount": 293987.34,
+      "sales": 4101674.95,
+      "aov": 2050.84
+    },
+    {
+      "date": "2026-12-27",
+      "orders": 2000,
+      "qty": 6120,
+      "gross": 4503665.05,
+      "discount": 306960.6,
+      "sales": 4196704.45,
+      "aov": 2098.35
+    },
+    {
+      "date": "2026-12-28",
+      "orders": 2000,
+      "qty": 5506,
+      "gross": 3734457.87,
+      "discount": 283256.84,
+      "sales": 3451201.03,
+      "aov": 1725.6
+    },
+    {
+      "date": "2026-12-29",
+      "orders": 2000,
+      "qty": 5658,
+      "gross": 3891546.67,
+      "discount": 303922.95,
+      "sales": 3587623.72,
+      "aov": 1793.81
+    },
+    {
+      "date": "2026-12-30",
+      "orders": 2000,
+      "qty": 5535,
+      "gross": 3773788.56,
+      "discount": 259716.52,
+      "sales": 3514072.04,
+      "aov": 1757.04
+    }
+  ],
+  "category_region": [
+    {
+      "category": "图书文娱",
+      "region": "东北",
+      "orders": 247,
+      "qty": 687,
+      "gross": 56335.43,
+      "discount": 3940.82,
+      "sales": 52394.61,
+      "aov": 212.12
+    },
+    {
+      "category": "图书文娱",
+      "region": "华东",
+      "orders": 1440,
+      "qty": 4201,
+      "gross": 312691.44,
+      "discount": 21469.21,
+      "sales": 291222.23,
+      "aov": 202.24
+    },
+    {
+      "category": "图书文娱",
+      "region": "华中",
+      "orders": 669,
+      "qty": 1950,
+      "gross": 142265.95,
+      "discount": 10196.33,
+      "sales": 132069.62,
+      "aov": 197.41
+    },
+    {
+      "category": "图书文娱",
+      "region": "华北",
+      "orders": 725,
+      "qty": 2138,
+      "gross": 157574.63,
+      "discount": 11393.7,
+      "sales": 146180.93,
+      "aov": 201.63
+    },
+    {
+      "category": "图书文娱",
+      "region": "华南",
+      "orders": 964,
+      "qty": 2788,
+      "gross": 209114.65,
+      "discount": 14631.96,
+      "sales": 194482.69,
+      "aov": 201.75
+    },
+    {
+      "category": "图书文娱",
+      "region": "西北",
+      "orders": 225,
+      "qty": 685,
+      "gross": 50423.27,
+      "discount": 2943.84,
+      "sales": 47479.43,
+      "aov": 211.02
+    },
+    {
+      "category": "图书文娱",
+      "region": "西南",
+      "orders": 453,
+      "qty": 1232,
+      "gross": 90213.67,
+      "discount": 6783.58,
+      "sales": 83430.09,
+      "aov": 184.17
+    },
+    {
+      "category": "家居日用",
+      "region": "东北",
+      "orders": 428,
+      "qty": 1324,
+      "gross": 290265.69,
+      "discount": 21535.33,
+      "sales": 268730.36,
+      "aov": 627.87
+    },
+    {
+      "category": "家居日用",
+      "region": "华东",
+      "orders": 2695,
+      "qty": 7736,
+      "gross": 1676080.96,
+      "discount": 124940.78,
+      "sales": 1551140.18,
+      "aov": 575.56
+    },
+    {
+      "category": "家居日用",
+      "region": "华中",
+      "orders": 1299,
+      "qty": 3691,
+      "gross": 779383.49,
+      "discount": 60386.14,
+      "sales": 718997.35,
+      "aov": 553.5
+    },
+    {
+      "category": "家居日用",
+      "region": "华北",
+      "orders": 1438,
+      "qty": 4272,
+      "gross": 914872.38,
+      "discount": 65594.56,
+      "sales": 849277.82,
+      "aov": 590.6
+    },
+    {
+      "category": "家居日用",
+      "region": "华南",
+      "orders": 1781,
+      "qty": 5132,
+      "gross": 1133969.94,
+      "discount": 83320.33,
+      "sales": 1050649.61,
+      "aov": 589.92
+    },
+    {
+      "category": "家居日用",
+      "region": "西北",
+      "orders": 437,
+      "qty": 1275,
+      "gross": 265609.52,
+      "discount": 18782.09,
+      "sales": 246827.43,
+      "aov": 564.82
+    },
+    {
+      "category": "家居日用",
+      "region": "西南",
+      "orders": 858,
+      "qty": 2403,
+      "gross": 549268.58,
+      "discount": 40148.01,
+      "sales": 509120.57,
+      "aov": 593.38
+    },
+    {
+      "category": "数码家电",
+      "region": "东北",
+      "orders": 672,
+      "qty": 1960,
+      "gross": 5212602.82,
+      "discount": 376384.12,
+      "sales": 4836218.7,
+      "aov": 7196.75
+    },
+    {
+      "category": "数码家电",
+      "region": "华东",
+      "orders": 3565,
+      "qty": 10328,
+      "gross": 27329578.71,
+      "discount": 1982149.28,
+      "sales": 25347429.43,
+      "aov": 7110.08
+    },
+    {
+      "category": "数码家电",
+      "region": "华中",
+      "orders": 1688,
+      "qty": 4869,
+      "gross": 12908729.67,
+      "discount": 961855.5,
+      "sales": 11946874.17,
+      "aov": 7077.53
+    },
+    {
+      "category": "数码家电",
+      "region": "华北",
+      "orders": 1940,
+      "qty": 5383,
+      "gross": 14105280.12,
+      "discount": 1025836.65,
+      "sales": 13079443.47,
+      "aov": 6741.98
+    },
+    {
+      "category": "数码家电",
+      "region": "华南",
+      "orders": 2429,
+      "qty": 6992,
+      "gross": 18445202.38,
+      "discount": 1364307.48,
+      "sales": 17080894.9,
+      "aov": 7032.07
+    },
+    {
+      "category": "数码家电",
+      "region": "西北",
+      "orders": 592,
+      "qty": 1683,
+      "gross": 4255351.64,
+      "discount": 312517.45,
+      "sales": 3942834.19,
+      "aov": 6660.19
+    },
+    {
+      "category": "数码家电",
+      "region": "西南",
+      "orders": 1229,
+      "qty": 3481,
+      "gross": 9151253.82,
+      "discount": 701800.54,
+      "sales": 8449453.28,
+      "aov": 6875.06
+    },
+    {
+      "category": "服饰鞋包",
+      "region": "东北",
+      "orders": 564,
+      "qty": 1570,
+      "gross": 621811.18,
+      "discount": 47879.48,
+      "sales": 573931.7,
+      "aov": 1017.61
+    },
+    {
+      "category": "服饰鞋包",
+      "region": "华东",
+      "orders": 3468,
+      "qty": 9837,
+      "gross": 3710926.47,
+      "discount": 268017.87,
+      "sales": 3442908.6,
+      "aov": 992.76
+    },
+    {
+      "category": "服饰鞋包",
+      "region": "华中",
+      "orders": 1684,
+      "qty": 4883,
+      "gross": 1868503.53,
+      "discount": 140801.48,
+      "sales": 1727702.05,
+      "aov": 1025.95
+    },
+    {
+      "category": "服饰鞋包",
+      "region": "华北",
+      "orders": 1946,
+      "qty": 5579,
+      "gross": 2122641.56,
+      "discount": 157350.4,
+      "sales": 1965291.16,
+      "aov": 1009.91
+    },
+    {
+      "category": "服饰鞋包",
+      "region": "华南",
+      "orders": 2472,
+      "qty": 7115,
+      "gross": 2694381.78,
+      "discount": 194809.32,
+      "sales": 2499572.46,
+      "aov": 1011.15
+    },
+    {
+      "category": "服饰鞋包",
+      "region": "西北",
+      "orders": 592,
+      "qty": 1763,
+      "gross": 638638.71,
+      "discount": 49330.62,
+      "sales": 589308.09,
+      "aov": 995.45
+    },
+    {
+      "category": "服饰鞋包",
+      "region": "西南",
+      "orders": 1171,
+      "qty": 3349,
+      "gross": 1269452.45,
+      "discount": 89627.23,
+      "sales": 1179825.22,
+      "aov": 1007.54
+    },
+    {
+      "category": "美妆个护",
+      "region": "东北",
+      "orders": 429,
+      "qty": 1239,
+      "gross": 462316.93,
+      "discount": 33251.49,
+      "sales": 429065.44,
+      "aov": 1000.15
+    },
+    {
+      "category": "美妆个护",
+      "region": "华东",
+      "orders": 2701,
+      "qty": 7723,
+      "gross": 2853985.68,
+      "discount": 205853.33,
+      "sales": 2648132.35,
+      "aov": 980.43
+    },
+    {
+      "category": "美妆个护",
+      "region": "华中",
+      "orders": 1264,
+      "qty": 3671,
+      "gross": 1338016.15,
+      "discount": 95212.09,
+      "sales": 1242804.06,
+      "aov": 983.23
+    },
+    {
+      "category": "美妆个护",
+      "region": "华北",
+      "orders": 1501,
+      "qty": 4283,
+      "gross": 1570888.04,
+      "discount": 122497.44,
+      "sales": 1448390.6,
+      "aov": 964.95
+    },
+    {
+      "category": "美妆个护",
+      "region": "华南",
+      "orders": 1887,
+      "qty": 5475,
+      "gross": 2038696.03,
+      "discount": 154268.52,
+      "sales": 1884427.51,
+      "aov": 998.64
+    },
+    {
+      "category": "美妆个护",
+      "region": "西北",
+      "orders": 429,
+      "qty": 1253,
+      "gross": 449513.55,
+      "discount": 37198.62,
+      "sales": 412314.93,
+      "aov": 961.11
+    },
+    {
+      "category": "美妆个护",
+      "region": "西南",
+      "orders": 909,
+      "qty": 2599,
+      "gross": 949733.08,
+      "discount": 67897.19,
+      "sales": 881835.89,
+      "aov": 970.12
+    },
+    {
+      "category": "食品生鲜",
+      "region": "东北",
+      "orders": 669,
+      "qty": 1915,
+      "gross": 157243.84,
+      "discount": 11903.73,
+      "sales": 145340.11,
+      "aov": 217.25
+    },
+    {
+      "category": "食品生鲜",
+      "region": "华东",
+      "orders": 3937,
+      "qty": 11579,
+      "gross": 983463.96,
+      "discount": 70361.6,
+      "sales": 913102.36,
+      "aov": 231.93
+    },
+    {
+      "category": "食品生鲜",
+      "region": "华中",
+      "orders": 1875,
+      "qty": 5344,
+      "gross": 439051.91,
+      "discount": 33769.32,
+      "sales": 405282.59,
+      "aov": 216.15
+    },
+    {
+      "category": "食品生鲜",
+      "region": "华北",
+      "orders": 2094,
+      "qty": 5991,
+      "gross": 513853.28,
+      "discount": 36825.1,
+      "sales": 477028.18,
+      "aov": 227.81
+    },
+    {
+      "category": "食品生鲜",
+      "region": "华南",
+      "orders": 2713,
+      "qty": 7863,
+      "gross": 657286.62,
+      "discount": 45256.43,
+      "sales": 612030.19,
+      "aov": 225.59
+    },
+    {
+      "category": "食品生鲜",
+      "region": "西北",
+      "orders": 627,
+      "qty": 1775,
+      "gross": 151034.17,
+      "discount": 10884.96,
+      "sales": 140149.21,
+      "aov": 223.52
+    },
+    {
+      "category": "食品生鲜",
+      "region": "西南",
+      "orders": 1294,
+      "qty": 3866,
+      "gross": 324136.34,
+      "discount": 23881.93,
+      "sales": 300254.41,
+      "aov": 232.04
+    }
+  ],
+  "validation": {
+    "export_rows": 94,
+    "sum_reconciliation": true,
+    "hbase_get_overview_value": 114743848.17,
+    "generated_from": "Hive ADS ORC export; final HBase reload verified by Get, Scan, Filter",
+    "date_range": [
+      "2026-12-01",
+      "2026-12-30"
+    ]
+  }
+}

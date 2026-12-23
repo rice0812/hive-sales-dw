@@ -1,0 +1,2 @@
+order_id,order_date,order_time,category,product_id,region,channel,payment_method,quantity,unit_price,discount_amount,sales_amount
+10060145,2026-12-09,09:22:00,未知类别,PSP041,华东,小程序,微信支付,1,128.10,12.81,115.29

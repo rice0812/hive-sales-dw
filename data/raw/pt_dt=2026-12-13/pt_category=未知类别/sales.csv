@@ -1,0 +1,2 @@
+order_id,order_date,order_time,category,product_id,region,channel,payment_method,quantity,unit_price,discount_amount,sales_amount
+10060143,2026-12-13,18:14:00,未知类别,PDG032,华东,pc, 微信支付 ,2,3887.82,777.56,6998.08

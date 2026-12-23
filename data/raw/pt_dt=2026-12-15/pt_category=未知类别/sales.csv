@@ -1,0 +1,2 @@
+order_id,order_date,order_time,category,product_id,region,channel,payment_method,quantity,unit_price,discount_amount,sales_amount
+10060144,2026-12-15,22:16:00,未知类别,PJJ035,华东,app, 支付宝 ,3,299.45,89.84,808.51
